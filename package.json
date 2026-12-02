@@ -1,0 +1,12 @@
+{
+    "displayName": "aplex-agent",
+    "name": "aplex-agent",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node --env-file=.env --use-env-proxy tests/math.js "
+    },
+    "dependencies": {
+    }
+}
